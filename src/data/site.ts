@@ -15,8 +15,8 @@ const whatsappMessage =
  * Add the real URL here to turn them into working buttons.
  */
 export const site = {
-  name: 'Darvin Darwin',
-  shortName: 'Darvin Darwin',
+  name: 'Davine Chepkwemboi',
+  shortName: 'Davine Chepkwemboi',
   role: 'Broadcast Journalism Intern',
   tagline: 'Reporting That Informs. Voices That Inspire.',
   intro:

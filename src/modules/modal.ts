@@ -149,7 +149,7 @@ export function openWorkModal(item: WorkItem): void {
     </div>
     ${video}
     ${placeholderNotice}
-    <p class="modal__body">${item.details}</p>
+    ${item.details ? `<p class="modal__body">${item.details}</p>` : ''}
     ${watchUrl ? `<a class="btn btn--primary" href="${watchUrl}" target="_blank" rel="noopener noreferrer">${watchLabel} ${icons.external}</a>` : ''}
   `);
 

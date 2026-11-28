@@ -1,6 +1,6 @@
 # Broadcast Journalist Portfolio
 
-A responsive, six-page portfolio for Darvin Darwin, a broadcast journalism intern at MMU Radio 99.9 FM Kajiado. The interface follows a clean editorial structure — utility bar, sticky navigation, split hero, section eyebrows, skill cards, project cards and footer — with a light, professional coral-red palette inspired by the reference portfolio, softened for readability. The Home hero uses a custom broadcast-studio illustration with a microphone, headphones and presentation screen, and section headings use a heavier weight.
+A responsive, six-page portfolio for Davine Chepkwemboi, a broadcast journalism intern at MMU Radio 99.9 FM Kajiado. The interface follows a clean editorial structure — utility bar, sticky navigation, split hero, section eyebrows, skill cards, project cards and footer — with a light, professional coral-red palette inspired by the reference portfolio, softened for readability. The Home hero uses a custom broadcast-studio illustration with a microphone, headphones and presentation screen, and section headings use a heavier weight.
 
 The home page is intentionally lean: hero, social buttons and a clear call to action. Deeper personal detail lives on **About Me**, and all video samples live on **My Work**.
 
@@ -17,7 +17,7 @@ Built with TypeScript + Vite. The output is static HTML, CSS and JavaScript, so 
 
 ## Current content
 
-The site uses the supplied name **Darvin Darwin**, the supplied **logo.jpeg**, **portrait.jpeg**, `dav.jpeg`, `radio.jpeg` and `davi.jpeg` images, the current **MMU Radio 99.9 FM Kajiado** internship, three YouTube samples from the **DAVIN CI’S** channel and one TikTok video sample.
+The site uses the supplied name **Davine Chepkwemboi**, the supplied **logo.jpeg**, **portrait.jpeg**, `dav.jpeg`, `radio.jpeg` and `davi.jpeg` images, the current **MMU Radio 99.9 FM Kajiado** internship, three YouTube samples and one TikTok video sample.
 
 The About page uses `dav.jpeg` and `davi.jpeg` in the first two editorial frames and `radio.jpeg` in the “Growing into the newsroom.” section. All three images fill their frames with `object-fit: cover` and a controlled maximum frame width.
 
