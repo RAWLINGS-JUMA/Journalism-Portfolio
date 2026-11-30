@@ -130,10 +130,10 @@ Recommended portrait: 3:4 ratio, at least 900 × 1200 px.
 
 ### 6. CV
 
-Replace `public/assets/documents/cv-placeholder.pdf` with the real CV. Then update `cvUrl` in `src/data/site.ts`, for example:
+Replace `public/assets/documents/Davine_Chepkwemboi_CV.pdf` with the latest CV if needed. Then confirm `cvUrl` in `src/data/site.ts` points to it:
 
 ```ts
-cvUrl: '/assets/documents/cv.pdf',
+cvUrl: './assets/documents/Davine_Chepkwemboi_CV.pdf',
 ```
 
 ### 7. SEO

@@ -25,7 +25,7 @@ export const site = {
   availability: 'Intern at MMU Radio 99.9 FM Kajiado',
   email: '' as string,
   phone: '+254 758 517136' as string,
-  cvUrl: './assets/documents/cv-placeholder.pdf',
+  cvUrl: './assets/documents/Davine_Chepkwemboi_CV.pdf',
   portrait: './assets/images/portrait.jpeg',
   logo: './assets/images/logo.jpeg',
 
